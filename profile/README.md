@@ -2,8 +2,8 @@
 
 ### ZapConvert
 
-Private file converter for PDFs, Office documents, images, spreadsheets, audio and video. 38 of its
-52 tools run entirely in your browser, so files never leave the device; the rest are processed in
+Private file converter for PDFs, Office documents, images, spreadsheets, audio and video. 44 of its
+58 tools run entirely in your browser, so files never leave the device; the rest are processed in
 memory and never stored.
 
 <br clear="left">
